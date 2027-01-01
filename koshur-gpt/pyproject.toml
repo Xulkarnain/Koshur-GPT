@@ -1,0 +1,10 @@
+[project]
+name = "koshur-gpt"
+version = "0.1.0"
+description = "Kashmiri speech and language AI platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["asr/tests"]
+pythonpath = ["."]
+addopts = "-v"

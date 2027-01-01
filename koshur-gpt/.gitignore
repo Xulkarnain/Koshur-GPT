@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Datasets
+asr/data/raw/
+asr/data/processed/
+asr/data/golden_test/audio/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.nemo
+*.onnx
+
+# Large experiment outputs
+checkpoints/
+wandb/
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
